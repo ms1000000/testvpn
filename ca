@@ -1,0 +1,6 @@
+{
+  "method": "chacha20-ietf-poly1305",
+  "password": "MzE1O",
+  "server_port": "8388",
+  "server": "ca01.proxysocks.xyz"
+}
